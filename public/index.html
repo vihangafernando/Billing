@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suranga Sea Food – Billing System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-icon">🦐</div>
+        <div>
+          <div class="brand-name">Suranga</div>
+          <div class="brand-sub">Sea Food</div>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+        <a class="nav-item active" data-page="dashboard" onclick="navigate('dashboard')">
+          <span class="nav-icon">📊</span><span>Dashboard</span>
+        </a>
+        <a class="nav-item" data-page="add-bill" onclick="navigate('add-bill')">
+          <span class="nav-icon">➕</span><span>Add Bill</span>
+        </a>
+        <a class="nav-item" data-page="bills" onclick="navigate('bills')">
+          <span class="nav-icon">📋</span><span>View Bills</span>
+        </a>
+        <a class="nav-item" data-page="payments" onclick="navigate('payments')">
+          <span class="nav-icon">💰</span><span>Payments</span>
+        </a>
+        <a class="nav-item" data-page="shop-sale" onclick="navigate('shop-sale')">
+          <span class="nav-icon">🛒</span><span>Shop Sales</span>
+        </a>
+        <a class="nav-item" data-page="purchase-orders" onclick="navigate('purchase-orders')">
+          <span class="nav-icon">📦</span><span>Purchase Orders</span>
+        </a>
+        <a class="nav-item" data-page="lorry-maintenance" onclick="navigate('lorry-maintenance')">
+          <span class="nav-icon">🚛</span><span>Lorry Maintenance</span>
+        </a>
+        <a class="nav-item" data-page="reports" onclick="navigate('reports')">
+          <span class="nav-icon">📈</span><span>Reports</span>
+        </a>
+      </nav>
+      <div class="sidebar-footer">Created by<br><strong>Vihanga Fernando</strong></div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+      <div id="page-dashboard" class="page active"></div>
+      <div id="page-add-bill" class="page"></div>
+      <div id="page-bills" class="page"></div>
+      <div id="page-payments" class="page"></div>
+      <div id="page-shop-sale" class="page"></div>
+      <div id="page-purchase-orders" class="page"></div>
+      <div id="page-lorry-maintenance" class="page"></div>
+      <div id="page-reports" class="page"></div>
+    </main>
+  </div>
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="modal-overlay" onclick="closeModal()">
+    <div class="modal" onclick="event.stopPropagation()">
+      <div class="modal-header">
+        <h3 id="modal-title">Bill Details</h3>
+        <button class="modal-close" onclick="closeModal()">✕</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

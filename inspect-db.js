@@ -1,0 +1,14 @@
+const Database = require('better-sqlite3');
+const path = require('path');
+const fs = require('fs');
+const dbPath = path.join(__dirname, 'database', 'data.sqlite');
+console.log('DB exists:', fs.existsSync(dbPath));
+const db = new Database(dbPath, { readonly: true });
+const count = db.prepare('SELECT count(*) AS c FROM bills').get().c;
+console.log('Total bills:', count);
+console.log('Earliest 5 bills:');
+console.log(db.prepare('SELECT billNumber, date, hotelName, totalAmount FROM bills ORDER BY date ASC, billNumber LIMIT 5').all());
+console.log('Latest 5 bills:');
+console.log(db.prepare('SELECT billNumber, date, hotelName, totalAmount FROM bills ORDER BY date DESC, billNumber DESC LIMIT 5').all());
+console.log('Top 10 hotel counts:');
+console.log(db.prepare('SELECT hotelName, count(*) AS c FROM bills GROUP BY hotelName ORDER BY c DESC LIMIT 10').all());

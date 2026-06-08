@@ -1,0 +1,48 @@
+{
+  "bills": [
+    {
+      "billNumber": "SSF-0001",
+      "date": "2026-04-22",
+      "hotelName": "Grand Hotel Colombo",
+      "totalAmount": 23000,
+      "paymentStatus": "unpaid",
+      "createdAt": "2026-04-22T09:53:47.425Z"
+    }
+  ],
+  "billItems": [
+    {
+      "id": "9022aa41-1b11-43eb-af41-441379b9ae12",
+      "billNumber": "SSF-0001",
+      "fishName": "Tuna",
+      "quantity": 10,
+      "total": 15000
+    },
+    {
+      "id": "2f1bd4f8-ab8f-4e7c-b21b-e114df07d9cd",
+      "billNumber": "SSF-0001",
+      "fishName": "Salmon",
+      "quantity": 5,
+      "total": 8000
+    }
+  ],
+  "hotels": [
+    "Grand Hotel Colombo"
+  ],
+  "fishNames": [
+    "Tuna",
+    "Salmon",
+    "Seer Fish",
+    "Snapper",
+    "Grouper",
+    "Pomfret",
+    "Mackerel",
+    "Prawns",
+    "Crab",
+    "Squid",
+    "Anchovy",
+    "Barramundi",
+    "Mullet",
+    "Tilapia",
+    "Catfish"
+  ]
+}
